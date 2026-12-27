@@ -1,0 +1,6 @@
+Signal,Direction,Description,Data_Type,Valid_Values
+Reset,Input,Resets or disables the output when high,1-bit digital signal,0 or 1
+Enable,Input,Enables the circuit operation when high,1-bit digital signal,0 or 1
+Input_A,Input,First logic input,1-bit digital signal,0 or 1
+Input_B,Input,Second logic input,1-bit digital signal,0 or 1
+Output,Output,Becomes high when Reset is 0 and all other inputs are 1,1-bit digital signal,0 or 1
