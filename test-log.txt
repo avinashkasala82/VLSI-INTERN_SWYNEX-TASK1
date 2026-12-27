@@ -1,0 +1,19 @@
+VLSI INTERNSHIP - TASK 01
+Project: Specify Logic - Simulated Digital Controller
+
+Test Execution Log
+------------------
+
+Test 1: Input validation
+Status: PASS
+
+Test 2: Expected output comparison
+Status: PASS
+
+Test 3: Actual output comparison
+Status: PASS
+
+Test 4: CSV file validation
+Status: PASS
+
+Overall Status: STARTER TEST LOG
