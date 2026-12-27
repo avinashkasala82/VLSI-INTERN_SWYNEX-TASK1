@@ -1,41 +1,31 @@
-# VLSI Design Internship
+# Clock and Reset Assumptions
 
-## Task 1: Specify Logic
+## 1. Clock Assumption
+This task uses combinational logic.
+No clock signal is required.
+The output changes according to the input values.
 
-### 1. Objective
-To define a digital logic function using Boolean expressions and verify its operation through a truth table.
+## 2. Reset Assumption
+Reset is an active-high signal.
 
-### 2. Inputs
-- Reset
-- Enable
-- Input A
-- Input B
+- Reset = 1: Output is forced to 0.
+- Reset = 0: Normal logic operation is allowed.
 
-### 3. Output
-- Y (1-bit output)
+## 3. Enable Assumption
+- Enable = 1: Logic operation is enabled.
+- Enable = 0: Output remains 0.
 
-### 4. Boolean Expression
+## 4. Output Condition
+Output becomes 1 only when:
+- Reset = 0
+- Enable = 1
+- Input_A = 1
+- Input_B = 1
 
-Y = NOT Reset AND Enable AND Input A AND Input B
+## 5. Boolean Expression
 
-### 5. Logic Description
-The output Y becomes HIGH (1) only when Reset is LOW (0), Enable is HIGH (1), Input A is HIGH (1), and Input B is HIGH (1).
+Output = NOT Reset AND Enable AND Input_A AND Input_B
 
-For all other input combinations, the output remains LOW (0).
-
-### 6. Truth Table
-All 16 possible combinations of the four binary inputs are considered.
-
-### 7. Tools Used
-- GitHub
-- CSV
-- Python
-
-### 8. Verification
-The expected output is compared with the calculated output for each test case.
-
-### 9. Expected Result
-All 16 test cases should pass successfully.
-
-### 10. Conclusion
-The digital logic function is specified using a Boolean expression and verified through truth table-based validation.
+## 6. Limitation
+This is a simulated combinational logic design.
+No physical hardware implementation is included.
