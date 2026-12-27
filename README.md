@@ -1,31 +1,62 @@
-# Clock and Reset Assumptions
+Specify Logic: Simulated Digital Controller (Task 01)
 
-## 1. Clock Assumption
-This task uses combinational logic.
-No clock signal is required.
-The output changes according to the input values.
+Project Description
 
-## 2. Reset Assumption
-Reset is an active-high signal.
+Practice project using the supplied synthetic data.
 
-- Reset = 1: Output is forced to 0.
-- Reset = 0: Normal logic operation is allowed.
+This project implements a simple digital controller using Boolean logic.
 
-## 3. Enable Assumption
-- Enable = 1: Logic operation is enabled.
-- Enable = 0: Output remains 0.
+Note: This is a practice project and not a real client system.
 
-## 4. Output Condition
-Output becomes 1 only when:
-- Reset = 0
-- Enable = 1
-- Input_A = 1
-- Input_B = 1
+Specification
 
-## 5. Boolean Expression
+Inputs:
 
-Output = NOT Reset AND Enable AND Input_A AND Input_B
+- "reset" (1 bit)
+- "enable" (1 bit)
+- "input_a" (1 bit)
+- "input_b" (1 bit)
 
-## 6. Limitation
-This is a simulated combinational logic design.
-No physical hardware implementation is included.
+Output:
+
+- "y" (1 bit)
+
+Boolean Logic Equation
+
+The output is defined as:
+
+y = (NOT reset) AND enable AND input_a AND input_b
+
+Truth Table
+
+reset| enable| input_a| input_b| y
+1| X| X| X| 0
+0| 0| X| X| 0
+0| 1| 0| X| 0
+0| 1| 1| 0| 0
+0| 1| 1| 1| 1
+
+"X" represents Don't Care.
+
+The complete 16-row truth table is provided in the "truth-table.csv" file.
+
+Expected Behaviour
+
+1. When "reset = 1", output "y = 0".
+2. When "enable = 0", output "y = 0".
+3. When "input_a = 0", output "y = 0".
+4. When "input_b = 0", output "y = 0".
+5. Output "y = 1" only when reset is 0 and all other inputs are 1.
+
+Project Files
+
+- "README.md" – Project description and logic specification.
+- "truth-table.csv" – Complete truth table.
+- "validation-template.csv" – Validation test template.
+- "validate.py" – Python validation script.
+- "test-log.txt" – Test execution log.
+
+Conclusion
+
+The digital controller follows the specified Boolean logic equation. The output becomes HIGH only when all required conditions are satisfied.
+
