@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (T08),1,1,PASS,Checked against practice data and truth table
+T02,Missing or empty input,Reject missing input,Pending,Pending,To be tested and screenshot recorded
+T03,Constraint violation (value other than 0 or 1),Reject invalid value,Pending,Pending,To be tested and screenshot recorded
